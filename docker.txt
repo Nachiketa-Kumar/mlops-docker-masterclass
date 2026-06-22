@@ -1,0 +1,10 @@
+Dockerfile is a text file with instructions on how to build a docker image, Its a
+blueprint for the image, specifying the environment, app, and dependencies.
+
+- key components are :
+1. FROM: Specifies the base image
+2. COPY or ADD: Adds files from your host system into the image.
+3. RUN: Executes commands in the image such as installing softwares
+4. CMD or ENTRYPOINT: Defines the command that runs when the container starts.
+5. EXPOSE: Specifies the port the container will listen on.
+
